@@ -1,0 +1,118 @@
+
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: var(--font-mono, monospace); }
+.root { padding: 1rem 0; color: var(--color-text-primary); }
+.tree { font-size: 13px; line-height: 1.9; }
+.line { display: flex; align-items: flex-start; gap: 0; padding: 1px 0; }
+.prefix { color: var(--color-text-tertiary); white-space: pre; user-select: none; }
+.folder { color: var(--color-text-info); font-weight: 500; }
+.file { color: var(--color-text-primary); }
+.file.py { color: #7F77DD; }
+.file.md { color: #1D9E75; }
+.file.env { color: #BA7517; }
+.file.sql { color: #D85A30; }
+.file.json { color: #639922; }
+.file.txt { color: var(--color-text-secondary); }
+.comment { color: var(--color-text-tertiary); font-size: 11.5px; margin-left: 8px; font-family: var(--font-sans); font-style: italic; }
+.section-label {
+  display: inline-block;
+  font-family: var(--font-sans);
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-text-tertiary);
+  background: var(--color-background-secondary);
+  border: 1px solid var(--color-border-tertiary);
+  border-radius: 4px;
+  padding: 1px 6px;
+  margin: 10px 0 4px 0;
+}
+.divider { border: none; border-top: 1px solid var(--color-border-tertiary); margin: 10px 0; }
+</style>
+
+<div class="root">
+<div class="tree">
+
+<div class="section-label">Project Root</div>
+<div class="line"><span class="prefix">📁 </span><span class="folder">cookpal-ai/</span></div>
+
+<div class="section-label">Config & Env</div>
+<div class="line"><span class="prefix">   ├── </span><span class="file env">.env</span><span class="comment">← API keys, Supabase URL, model config</span></div>
+<div class="line"><span class="prefix">   ├── </span><span class="file env">.env.example</span><span class="comment">← template untuk tim</span></div>
+<div class="line"><span class="prefix">   ├── </span><span class="file json">requirements.txt</span><span class="comment">← Python dependencies</span></div>
+<div class="line"><span class="prefix">   ├── </span><span class="file json">pyproject.toml</span><span class="comment">← project metadata & tool config</span></div>
+<div class="line"><span class="prefix">   └── </span><span class="file md">README.md</span><span class="comment">← docs setup & cara run</span></div>
+
+<div class="section-label">Configuration</div>
+<div class="line"><span class="prefix">📁 </span><span class="folder">   config/</span></div>
+<div class="line"><span class="prefix">   │   ├── </span><span class="file py">__init__.py</span></div>
+<div class="line"><span class="prefix">   │   ├── </span><span class="file py">settings.py</span><span class="comment">← pydantic settings, load .env</span></div>
+<div class="line"><span class="prefix">   │   └── </span><span class="file py">prompts.py</span><span class="comment">← semua system prompt & template</span></div>
+
+<div class="section-label">Core AI Modules</div>
+<div class="line"><span class="prefix">📁 </span><span class="folder">   core/</span></div>
+<div class="line"><span class="prefix">   │   ├── </span><span class="file py">__init__.py</span></div>
+<div class="line"><span class="prefix">   │   ├── </span><span class="file py">llm.py</span><span class="comment">← Anthropic Claude client wrapper</span></div>
+<div class="line"><span class="prefix">   │   ├── </span><span class="file py">embeddings.py</span><span class="comment">← generate & cache embeddings</span></div>
+<div class="line"><span class="prefix">   │   └── </span><span class="file py">chat_history.py</span><span class="comment">← kelola riwayat percakapan</span></div>
+
+<div class="section-label">RAG System</div>
+<div class="line"><span class="prefix">📁 </span><span class="folder">   rag/</span></div>
+<div class="line"><span class="prefix">   │   ├── </span><span class="file py">__init__.py</span></div>
+<div class="line"><span class="prefix">   │   ├── </span><span class="file py">retriever.py</span><span class="comment">← semantic search ke Supabase vector</span></div>
+<div class="line"><span class="prefix">   │   ├── </span><span class="file py">indexer.py</span><span class="comment">← proses & simpan dokumen ke vector DB</span></div>
+<div class="line"><span class="prefix">   │   ├── </span><span class="file py">chunker.py</span><span class="comment">← split teks jadi chunk optimal</span></div>
+<div class="line"><span class="prefix">   │   └── </span><span class="file py">pipeline.py</span><span class="comment">← orchestrate retrieve → augment → generate</span></div>
+
+<div class="section-label">AI Features</div>
+<div class="line"><span class="prefix">📁 </span><span class="folder">   features/</span></div>
+<div class="line"><span class="prefix">   │   ├── </span><span class="file py">__init__.py</span></div>
+<div class="line"><span class="prefix">   │   ├── </span><span class="file py">recipe_generator.py</span><span class="comment">← Cook With What You Have</span></div>
+<div class="line"><span class="prefix">   │   ├── </span><span class="file py">meal_planner.py</span><span class="comment">← Smart Meal Planner AI</span></div>
+<div class="line"><span class="prefix">   │   ├── </span><span class="file py">nutrition_advisor.py</span><span class="comment">← Mood & Nutrition-Based Recipes</span></div>
+<div class="line"><span class="prefix">   │   ├── </span><span class="file py">shopping_list.py</span><span class="comment">← Automatic Shopping List AI</span></div>
+<div class="line"><span class="prefix">   │   └── </span><span class="file py">pantry_analyzer.py</span><span class="comment">← Pantry Tracker intelligence</span></div>
+
+<div class="section-label">Chatbot</div>
+<div class="line"><span class="prefix">📁 </span><span class="folder">   chatbot/</span></div>
+<div class="line"><span class="prefix">   │   ├── </span><span class="file py">__init__.py</span></div>
+<div class="line"><span class="prefix">   │   ├── </span><span class="file py">agent.py</span><span class="comment">← main chatbot logic & routing</span></div>
+<div class="line"><span class="prefix">   │   ├── </span><span class="file py">intent_classifier.py</span><span class="comment">← deteksi intent user</span></div>
+<div class="line"><span class="prefix">   │   └── </span><span class="file py">response_formatter.py</span><span class="comment">← format output ke struktur API</span></div>
+
+<div class="section-label">Database (Supabase)</div>
+<div class="line"><span class="prefix">📁 </span><span class="folder">   database/</span></div>
+<div class="line"><span class="prefix">   │   ├── </span><span class="file py">__init__.py</span></div>
+<div class="line"><span class="prefix">   │   ├── </span><span class="file py">supabase_client.py</span><span class="comment">← koneksi & query Supabase</span></div>
+<div class="line"><span class="prefix">   │   ├── </span><span class="file py">vector_store.py</span><span class="comment">← pgvector CRUD operations</span></div>
+<div class="line"><span class="prefix">   │   └── </span><span class="file sql">migrations/</span></div>
+<div class="line"><span class="prefix">   │       ├── </span><span class="file sql">001_create_vectors.sql</span><span class="comment">← table + pgvector extension</span></div>
+<div class="line"><span class="prefix">   │       └── </span><span class="file sql">002_create_recipes.sql</span><span class="comment">← recipe knowledge base</span></div>
+
+<div class="section-label">API Layer</div>
+<div class="line"><span class="prefix">📁 </span><span class="folder">   api/</span></div>
+<div class="line"><span class="prefix">   │   ├── </span><span class="file py">__init__.py</span></div>
+<div class="line"><span class="prefix">   │   ├── </span><span class="file py">main.py</span><span class="comment">← FastAPI app entry point</span></div>
+<div class="line"><span class="prefix">   │   ├── </span><span class="file py">routes/</span></div>
+<div class="line"><span class="prefix">   │   │   ├── </span><span class="file py">chat.py</span><span class="comment">← POST /chat endpoint</span></div>
+<div class="line"><span class="prefix">   │   │   ├── </span><span class="file py">recipes.py</span><span class="comment">← recipe generation endpoints</span></div>
+<div class="line"><span class="prefix">   │   │   └── </span><span class="file py">index.py</span><span class="comment">← ingest dokumen ke RAG</span></div>
+<div class="line"><span class="prefix">   │   └── </span><span class="file py">schemas.py</span><span class="comment">← Pydantic request/response models</span></div>
+
+<div class="section-label">Knowledge Base (RAG Docs)</div>
+<div class="line"><span class="prefix">📁 </span><span class="folder">   data/</span></div>
+<div class="line"><span class="prefix">   │   ├── </span><span class="file md">recipes/</span><span class="comment">← dokumen resep untuk di-index</span></div>
+<div class="line"><span class="prefix">   │   ├── </span><span class="file md">nutrition/</span><span class="comment">← info nutrisi & kesehatan</span></div>
+<div class="line"><span class="prefix">   │   └── </span><span class="file md">ingredients/</span><span class="comment">← database bahan & substitusi</span></div>
+
+<div class="section-label">Testing</div>
+<div class="line"><span class="prefix">📁 </span><span class="folder">   tests/</span></div>
+<div class="line"><span class="prefix">       ├── </span><span class="file py">test_rag_pipeline.py</span></div>
+<div class="line"><span class="prefix">       ├── </span><span class="file py">test_recipe_generator.py</span></div>
+<div class="line"><span class="prefix">       ├── </span><span class="file py">test_chatbot_agent.py</span></div>
+<div class="line"><span class="prefix">       └── </span><span class="file py">test_embeddings.py</span></div>
+
+</div>
+</div>

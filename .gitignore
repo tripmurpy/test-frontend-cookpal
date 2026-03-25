@@ -1,0 +1,51 @@
+# ========================
+# CookPal .gitignore
+# ========================
+
+# --- Environment & Secrets ---
+.env
+.env.*
+!.env.example
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# --- Virtual Environments ---
+venv/
+.venv/
+env/
+
+# --- IDE ---
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- ML Models (cached locally) ---
+models/
+*.bin
+*.safetensors
+*.onnx
+
+# --- Data (large files) ---
+# Uncomment if you don't want to push raw data
+# data/
+
+# --- Logs ---
+*.log
+logs/
+
+# --- Node (if frontend added later) ---
+node_modules/

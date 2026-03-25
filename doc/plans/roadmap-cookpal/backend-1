@@ -1,0 +1,80 @@
+# 🗄️ CookPal Supabase Database Setup — Walkthrough
+
+## Summary
+
+Setup production-grade database schema pada Supabase project **cookpal.ai** (`nxcxqsisbgtwzuttzilv`) berdasarkan dokumentasi dari Notion page "🍳 CookPal — AI Implementation Full Blueprint".
+
+## Migrations Applied
+
+| # | Migration | Status |
+|---|-----------|--------|
+| 1 | `enable_pgvector_extension` | ✅ |
+| 2 | `create_core_tables` | ✅ |
+| 3 | `create_rag_embeddings` | ✅ |
+| 4 | `enable_rls_policies` | ✅ |
+
+## Tables Created (15 total)
+
+| Table | Purpose | RLS |
+|-------|---------|-----|
+| `profiles` | User profiles, linked to `auth.users` | ✅ |
+| `health_profiles` | Health goals, allergies, diet type | ✅ |
+| `user_context` | Mood, fasting, rush status per session | ✅ |
+| `ingredients` | Master ingredient list + embeddings | ✅ |
+| `pantry_items` | User pantry inventory | ✅ |
+| `recipes` | Recipe catalog + embeddings | ✅ |
+| `recipe_ingredients` | Recipe ↔ Ingredient junction | ✅ |
+| `meal_plans` | Daily/weekly/monthly meal plans | ✅ |
+| `meal_plan_items` | Individual meals in a plan | ✅ |
+| `shopping_lists` | Generated shopping lists | ✅ |
+| `shopping_list_items` | Items in shopping list | ✅ |
+| `chat_sessions` | Chat conversation sessions | ✅ |
+| `chat_messages` | Individual chat messages | ✅ |
+| `recipe_embeddings` | RAG chunks from recipes | ✅ |
+| `kb_documents` | General knowledge base RAG docs | ✅ |
+
+## Pro Backend Features Added
+
+Beyond the Notion blueprint, these production enhancements were added:
+
+### 🔧 Database Functions
+- **`match_recipe_embeddings()`** — Cosine similarity search for recipe RAG
+- **`match_kb_documents()`** — Cosine similarity search for knowledge base RAG
+- **`handle_new_user()`** — Auto-creates profile on user signup
+- **`update_updated_at_column()`** — Auto-updates timestamp on profile changes
+
+### 📊 Performance Indexes (20+)
+- **GIN index** on `recipes.tags` for array searches
+- **Partial indexes** on `pantry_items.expiry_date` and `shopping_list_items` (unchecked only)
+- **Composite indexes** on `meal_plans(start_date, end_date)`
+- **DESC index** on `chat_messages.created_at` for reverse chronological
+
+### 🔒 Security
+- RLS enabled on **all 15 tables**
+- User-specific tables: `auth.uid() = user_id` policy
+- Child tables (meal_plan_items, shopping_list_items, chat_messages): subquery policies
+- Public tables (recipes, ingredients, embeddings): SELECT-only for authenticated users
+
+### 📐 Views
+- **`pantry_items_with_expiry`** — Adds computed `is_expired` and `is_expiring_soon` fields
+
+## Adaptations from Notion Schema
+
+| Issue | Fix |
+|-------|-----|
+| `GENERATED ALWAYS AS (CURRENT_DATE)` not immutable | Replaced with `pantry_items_with_expiry` VIEW |
+| HNSW index max 2000 dimensions | IVFFlat index noted for post-ingestion (3072 dims) |
+| No auto-profile creation | Added `handle_new_user()` trigger on `auth.users` |
+| No search functions | Added `match_recipe_embeddings()` + `match_kb_documents()` |
+
+## Next Steps
+
+> [!TIP]
+> After ingesting data, create IVFFlat vector indexes:
+> ```sql
+> CREATE INDEX idx_recipe_embeddings_ivfflat ON recipe_embeddings
+> USING ivfflat (embedding vector_cosine_ops) WITH (lists = 100);
+>
+> CREATE INDEX idx_kb_documents_ivfflat ON kb_documents
+> USING ivfflat (embedding vector_cosine_ops) WITH (lists = 100);
+> ```

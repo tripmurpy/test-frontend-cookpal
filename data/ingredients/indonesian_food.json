@@ -1,0 +1,1605 @@
+[
+  {
+    "id": 1,
+    "nama": "Nasi Goreng",
+    "deskripsi": "Nasi yang digoreng dengan bumbu khas Indonesia, sering disajikan dengan telur dan kerupuk.",
+    "gambar": "https://tse1.mm.bing.net/th/id/OIP.96HBHEgIZpnfGlVrxZBkEwHaE8?rs=1&pid=ImgDetMain&o=7&rm=3",
+    "harga": 20000
+  },
+  {
+    "id": 2,
+    "nama": "Rendang",
+    "deskripsi": "Masakan daging sapi dimasak lama dengan santan dan rempah khas Minangkabau.",
+    "gambar": "https://asset.kompas.com/crops/QsUYn6p5xK4DsivCrxa0_TXdjuk=/10x36:890x623/1200x800/data/photo/2023/03/25/641e5ef63dea4.jpg",
+    "harga": 35000
+  },
+  {
+    "id": 3,
+    "nama": "Sate Ayam",
+    "deskripsi": "Potongan daging ayam yang ditusuk dan dibakar, disajikan dengan saus kacang.",
+    "gambar": "https://assets.promediateknologi.id/crop/65x428:1002x1434/750x500/webp/photo/2023/03/25/Screenshot_20230325-203938_Instagram-1915831717.jpg",
+    "harga": 25000
+  },
+  {
+    "id": 4,
+    "nama": "Gado-Gado",
+    "deskripsi": "Sayuran rebus dengan saus kacang, disajikan dengan lontong dan telur rebus.",
+    "gambar": "https://asset.kompas.com/crops/tPVbCuffNjj7zC5TWENvHbUmrns=/0x0:4320x2880/1200x800/data/photo/2020/03/27/5e7d670354c30.jpg",
+    "harga": 18000
+  },
+  {
+    "id": 5,
+    "nama": "Bakso",
+    "deskripsi": "Bola daging sapi yang disajikan dalam kuah gurih dengan mi dan tahu.",
+    "gambar": "https://static.promediateknologi.id/crop/56x680:1030x1469/0x0/webp/photo/p2/74/2025/04/22/Screenshot_20250422_130214-2658937143.jpg",
+    "harga": 22000
+  },
+  {
+    "id": 6,
+    "nama": "Soto Ayam",
+    "deskripsi": "Sup ayam berkuah kuning dengan bihun, telur, dan koya gurih.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/5/58/Soto_ayam_surabaya.jpg",
+    "harga": 21000
+  },
+  {
+    "id": 7,
+    "nama": "Nasi Padang",
+    "deskripsi": "Nasi dengan aneka lauk khas Minang seperti rendang, ayam pop, dan sambal ijo.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Nasi_Padang.JPG",
+    "harga": 30000
+  },
+  {
+    "id": 8,
+    "nama": "Pempek",
+    "deskripsi": "Makanan khas Palembang dari ikan dan sagu, disajikan dengan cuka asam pedas.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Pempek_Kapal_Selam.jpg",
+    "harga": 17000
+  },
+  {
+    "id": 9,
+    "nama": "Gudeg",
+    "deskripsi": "Masakan nangka muda khas Yogyakarta dimasak dengan santan dan gula merah.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/5/51/Gudeg_yogyakarta.jpg",
+    "harga": 25000
+  },
+  {
+    "id": 10,
+    "nama": "Rawon",
+    "deskripsi": "Sup daging sapi dengan kuah hitam dari kluwek khas Jawa Timur.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/9/97/Rawon_Setan.jpg",
+    "harga": 28000
+  },
+  {
+    "id": 11,
+    "nama": "Nasi Uduk",
+    "deskripsi": "Nasi gurih dimasak dengan santan, disajikan dengan ayam goreng dan sambal.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/3/33/Nasi_uduk_Betawi.jpg",
+    "harga": 15000
+  },
+  {
+    "id": 12,
+    "nama": "Lontong Sayur",
+    "deskripsi": "Lontong dengan kuah santan sayur labu siam dan tahu tempe.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Lontong_sayur.jpg",
+    "harga": 14000
+  },
+  {
+    "id": 13,
+    "nama": "Ayam Betutu",
+    "deskripsi": "Ayam utuh dimasak dengan bumbu Bali pedas dan rempah yang kuat.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Ayam_betutu_Bali.jpg",
+    "harga": 35000
+  },
+  {
+    "id": 14,
+    "nama": "Bebek Goreng",
+    "deskripsi": "Bebek goreng garing dengan sambal terasi dan lalapan segar.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Bebek_Goreng_Surabaya.jpg",
+    "harga": 32000
+  },
+  {
+    "id": 15,
+    "nama": "Ayam Penyet",
+    "deskripsi": "Ayam goreng yang dipenyet bersama sambal pedas dan lalapan.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Ayam_penyet.jpg",
+    "harga": 23000
+  },
+  {
+    "id": 16,
+    "nama": "Tahu Tek",
+    "deskripsi": "Tahu goreng dan lontong disiram bumbu kacang petis khas Surabaya.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/2/22/Tahu_tek_surabaya.jpg",
+    "harga": 15000
+  },
+  {
+    "id": 17,
+    "nama": "Kerak Telor",
+    "deskripsi": "Makanan khas Betawi dari telur bebek dan beras ketan, gurih dan renyah.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Kerak_Telor_Betawi.jpg",
+    "harga": 12000
+  },
+  {
+    "id": 18,
+    "nama": "Soto Betawi",
+    "deskripsi": "Soto khas Jakarta dengan kuah santan gurih dan daging sapi.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Soto_Betawi_Haji_Husein.jpg",
+    "harga": 25000
+  },
+  {
+    "id": 19,
+    "nama": "Sayur Asem",
+    "deskripsi": "Sayur segar berkuah asam dari tamarind khas Jawa.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/0/05/Sayur_asem.jpg",
+    "harga": 15000
+  },
+  {
+    "id": 20,
+    "nama": "Sate Lilit",
+    "deskripsi": "Sate khas Bali dari daging cincang dan parutan kelapa dibakar di tusuk serai.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/1/18/Sate_Lilit_Bali.jpg",
+    "harga": 27000
+  },
+  {
+    "id": 21,
+    "nama": "Es Cendol",
+    "deskripsi": "Minuman manis dari tepung beras hijau, santan, dan gula merah cair.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Cendol_bandung.jpg",
+    "harga": 12000
+  },
+  {
+    "id": 22,
+    "nama": "Es Teler",
+    "deskripsi": "Campuran alpukat, kelapa muda, dan nangka dalam susu manis dan es.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Es_teler_jakarta.jpg",
+    "harga": 15000
+  },
+  {
+    "id": 23,
+    "nama": "Martabak Manis",
+    "deskripsi": "Pancake tebal isi cokelat, kacang, keju, atau meses yang lembut dan legit.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Martabak_manis_terang_bulan.jpg",
+    "harga": 20000
+  },
+  {
+    "id": 24,
+    "nama": "Klepon",
+    "deskripsi": "Kue bola ketan isi gula merah cair dan taburan kelapa parut.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/8/86/Klepon_ketan.jpg",
+    "harga": 10000
+  },
+  {
+    "id": 25,
+    "nama": "Lemper",
+    "deskripsi": "Ketan isi ayam suwir dibungkus daun pisang, gurih dan lembut.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/8/83/Lemper_ayam.jpg",
+    "harga": 10000
+  },
+  {
+    "id": 26,
+    "nama": "Rujak Cingur",
+    "deskripsi": "Campuran sayur dan buah dengan bumbu petis khas Surabaya.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/1/10/Rujak_cingur.jpg",
+    "harga": 18000
+  },
+  {
+    "id": 27,
+    "nama": "Sop Buntut",
+    "deskripsi": "Sup buntut sapi dengan kuah bening gurih dan sayuran.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Sop_buntut_jakarta.jpg",
+    "harga": 32000
+  },
+  {
+    "id": 28,
+    "nama": "Nasi Liwet",
+    "deskripsi": "Nasi gurih khas Sunda disajikan dengan lauk dan sambal terasi.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Nasi_liwet_sunda.jpg",
+    "harga": 25000
+  },
+  {
+    "id": 29,
+    "nama": "Tempe Mendoan",
+    "deskripsi": "Tempe tipis berbalut tepung yang digoreng setengah matang.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Tempe_mendoan.jpg",
+    "harga": 10000
+  },
+  {
+    "id": 30,
+    "nama": "Tahu Sumedang",
+    "deskripsi": "Tahu goreng khas Sumedang dengan tekstur renyah di luar lembut di dalam.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Tahu_Sumedang.jpg",
+    "harga": 8000
+  },
+   {
+    "id": 31,
+    "nama": "Bakmi Jawa",
+    "deskripsi": "Mi kuning dimasak dengan ayam, telur, dan bumbu khas Jawa, bisa goreng atau godog.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/6/63/Bakmi_jawa_godog.jpg",
+    "harga": 23000
+  },
+  {
+    "id": 32,
+    "nama": "Sate Kambing",
+    "deskripsi": "Daging kambing dibakar dengan bumbu kecap manis dan bawang goreng.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Sate_Kambing_Madura.jpg",
+    "harga": 30000
+  },
+  {
+    "id": 33,
+    "nama": "Nasi Kuning",
+    "deskripsi": "Nasi berwarna kuning dari kunyit, disajikan dengan ayam goreng dan sambal.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Nasi_kuning_komplit.jpg",
+    "harga": 15000
+  },
+  {
+    "id": 34,
+    "nama": "Pecel Lele",
+    "deskripsi": "Lele goreng dengan sambal tomat pedas dan lalapan segar.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/8/83/Pecel_lele_lamongan.jpg",
+    "harga": 20000
+  },
+  {
+    "id": 35,
+    "nama": "Bubur Ayam",
+    "deskripsi": "Bubur nasi gurih dengan suwiran ayam, cakwe, dan kerupuk.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/5/57/Bubur_ayam.jpg",
+    "harga": 12000
+  },
+  {
+    "id": 36,
+    "nama": "Lumpia Semarang",
+    "deskripsi": "Kulit tipis berisi rebung, telur, dan ayam khas Kota Semarang.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Lumpia_Semarang.jpg",
+    "harga": 15000
+  },
+  {
+    "id": 37,
+    "nama": "Coto Makassar",
+    "deskripsi": "Sup daging sapi khas Makassar dengan bumbu kacang dan rempah pekat.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Coto_Makassar.jpg",
+    "harga": 27000
+  },
+  {
+    "id": 38,
+    "nama": "Sop Konro",
+    "deskripsi": "Sup iga sapi khas Bugis dengan kuah hitam dari rempah dan kluwek.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Sop_Konro_Makassar.jpg",
+    "harga": 30000
+  },
+  {
+    "id": 39,
+    "nama": "Bakwan",
+    "deskripsi": "Gorengan sayur renyah dari wortel, kubis, dan tepung terigu.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Bakwan_sayur.jpg",
+    "harga": 8000
+  },
+  {
+    "id": 40,
+    "nama": "Serabi",
+    "deskripsi": "Pancake tradisional dari tepung beras dan santan dengan rasa manis atau gurih.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Serabi_Notosuman_Solo.jpg",
+    "harga": 10000
+  },
+  {
+    "id": 41,
+    "nama": "Onde-onde",
+    "deskripsi": "Kue bulat dari tepung ketan dengan isian kacang hijau dan taburan wijen.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/6/67/Onde-onde_ketan.jpg",
+    "harga": 9000
+  },
+  {
+    "id": 42,
+    "nama": "Getuk Lindri",
+    "deskripsi": "Penganan tradisional dari singkong kukus yang ditumbuk dan diberi warna cerah.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Getuk_lindri_tradisional.jpg",
+    "harga": 9000
+  },
+  {
+    "id": 43,
+    "nama": "Nasi Campur Bali",
+    "deskripsi": "Nasi dengan berbagai lauk khas Bali seperti lawar, sate lilit, dan ayam suwir.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Nasi_Campur_Bali.jpg",
+    "harga": 28000
+  },
+  {
+    "id": 44,
+    "nama": "Sate Padang",
+    "deskripsi": "Sate khas Minang dengan saus kental berbumbu rempah dan cabai.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Sate_Padang_Pariaman.jpg",
+    "harga": 27000
+  },
+  {
+    "id": 45,
+    "nama": "Lontong Balap",
+    "deskripsi": "Lontong dengan tauge, lentho, dan kuah gurih khas Surabaya.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Lontong_balap_surabaya.jpg",
+    "harga": 14000
+  },
+  {
+    "id": 46,
+    "nama": "Kue Lumpur",
+    "deskripsi": "Kue lembut dari kentang, santan, dan vanila dengan rasa manis legit.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Kue_Lumpur_Surabaya.jpg",
+    "harga": 9000
+  },
+  {
+    "id": 47,
+    "nama": "Es Dawet",
+    "deskripsi": "Minuman tradisional dari cendol hitam Banjarnegara dengan santan dan gula aren.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Es_dawet_ireng_banjarnegara.jpg",
+    "harga": 12000
+  },
+  {
+    "id": 48,
+    "nama": "Wedang Jahe",
+    "deskripsi": "Minuman hangat dari rebusan jahe, gula merah, dan rempah pilihan.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/d/db/Wedang_jahe.jpg",
+    "harga": 10000
+  },
+  {
+    "id": 49,
+    "nama": "Kolak Pisang",
+    "deskripsi": "Pisang rebus dalam kuah santan manis dengan gula merah dan daun pandan.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Kolak_pisang.jpg",
+    "harga": 12000
+  },
+  {
+    "id": 50,
+    "nama": "Es Campur",
+    "deskripsi": "Campuran buah, agar, dan sirup manis disajikan dengan es serut segar.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/6/67/Es_campur_jakarta.jpg",
+    "harga": 13000
+  },
+    {
+    "id": 51,
+    "nama": "Asinan Bogor",
+    "deskripsi": "Campuran buah dan sayur segar dengan kuah asam manis pedas khas Bogor.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Asinan_Bogor.jpg",
+    "harga": 15000
+  },
+  {
+    "id": 52,
+    "nama": "Soto Kudus",
+    "deskripsi": "Soto khas Kudus dengan suwiran ayam, taoge, dan kuah bening gurih.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/3/37/Soto_Kudus.jpg",
+    "harga": 22000
+  },
+  {
+    "id": 53,
+    "nama": "Bubur Sumsum",
+    "deskripsi": "Bubur lembut dari tepung beras disajikan dengan kuah gula merah cair.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/7/70/Bubur_Sumsum.jpg",
+    "harga": 10000
+  },
+  {
+    "id": 54,
+    "nama": "Sate Maranggi",
+    "deskripsi": "Sate sapi khas Purwakarta dengan bumbu manis gurih dan sambal oncom.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/8/84/Sate_Maranggi.jpg",
+    "harga": 28000
+  },
+  {
+    "id": 55,
+    "nama": "Nasi Pecel",
+    "deskripsi": "Nasi dengan sayuran rebus disiram sambal kacang khas Jawa Timur.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Nasi_pecel_madiun.jpg",
+    "harga": 18000
+  },
+  {
+    "id": 56,
+    "nama": "Bakpia Pathok",
+    "deskripsi": "Kue khas Yogyakarta berisi kacang hijau manis dalam kulit tipis lembut.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Bakpia_pathok_yogyakarta.jpg",
+    "harga": 12000
+  },
+  {
+    "id": 57,
+    "nama": "Gulai Kambing",
+    "deskripsi": "Daging kambing dimasak dalam kuah santan kental dengan rempah Melayu.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/1/12/Gulai_Kambing.jpg",
+    "harga": 33000
+  },
+  {
+    "id": 58,
+    "nama": "Bajigur",
+    "deskripsi": "Minuman hangat khas Sunda dari santan, gula aren, dan jahe.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Bajigur.jpg",
+    "harga": 10000
+  },
+  {
+    "id": 59,
+    "nama": "Bandrek",
+    "deskripsi": "Minuman hangat dari jahe, gula merah, dan rempah untuk menghangatkan tubuh.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Bandrek_minuman_tradisional.jpg",
+    "harga": 10000
+  },
+  {
+    "id": 60,
+    "nama": "Lontong Medan",
+    "deskripsi": "Lontong dengan kuah santan, sayur, tauco, dan ikan teri medan.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Lontong_Medan.jpg",
+    "harga": 17000
+  },
+  {
+    "id": 61,
+    "nama": "Nasi Goreng Mawut",
+    "deskripsi": "Perpaduan nasi goreng dan mi goreng dengan bumbu pedas khas Jawa.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/4/44/Nasi_goreng_mawut.jpg",
+    "harga": 23000
+  },
+  {
+    "id": 62,
+    "nama": "Es Doger",
+    "deskripsi": "Minuman es campur khas Bandung dari tape, ketan hitam, dan kelapa muda.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Es_Doger_Bandung.jpg",
+    "harga": 12000
+  },
+  {
+    "id": 63,
+    "nama": "Bakwan Malang",
+    "deskripsi": "Pangsit, tahu isi, dan bakso goreng dalam kuah gurih khas Malang.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/9/90/Bakwan_Malang.jpg",
+    "harga": 23000
+  },
+  {
+    "id": 64,
+    "nama": "Sate Klathak",
+    "deskripsi": "Sate kambing khas Bantul yang dibakar dengan tusuk jeruji sepeda.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/3/37/Sate_Klathak_Bantul.jpg",
+    "harga": 32000
+  },
+  {
+    "id": 65,
+    "nama": "Tahu Campur",
+    "deskripsi": "Tahu goreng, mi, daging, dan kuah petis khas Lamongan.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/1/19/Tahu_campur_lamongan.jpg",
+    "harga": 20000
+  },
+  {
+    "id": 66,
+    "nama": "Lontong Kupang",
+    "deskripsi": "Lontong disajikan dengan kerang kecil (kupang) dan sambal petis.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/9/96/Lontong_Kupang_Sidoarjo.jpg",
+    "harga": 19000
+  },
+  {
+    "id": 67,
+    "nama": "Sate Madura",
+    "deskripsi": "Sate ayam khas Madura dengan bumbu kacang dan lontong.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/2/25/Sate_Madura.jpg",
+    "harga": 25000
+  },
+  {
+    "id": 68,
+    "nama": "Nasi Timbel",
+    "deskripsi": "Nasi dibungkus daun pisang disajikan dengan ayam goreng dan sambal.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/4/43/Nasi_Timbel.jpg",
+    "harga": 24000
+  },
+  {
+    "id": 69,
+    "nama": "Sayur Lodeh",
+    "deskripsi": "Sayur labu, kacang panjang, dan tempe dalam kuah santan gurih.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/4/41/Sayur_lodeh.jpg",
+    "harga": 15000
+  },
+  {
+    "id": 70,
+    "nama": "Karedok",
+    "deskripsi": "Salad sayur mentah khas Sunda dengan saus kacang pedas manis.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/2/22/Karedok_sunda.jpg",
+    "harga": 15000
+  },
+  {
+    "id": 71,
+    "nama": "Lemper Abon",
+    "deskripsi": "Ketan isi abon sapi, dibungkus daun pisang dan dikukus harum.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Lemper_abon.jpg",
+    "harga": 9000
+  },
+  {
+    "id": 72,
+    "nama": "Kue Putu",
+    "deskripsi": "Kue tradisional kukus isi gula merah dan parutan kelapa.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Kue_Putu_Bambu.jpg",
+    "harga": 8000
+  },
+  {
+    "id": 73,
+    "nama": "Kue Cubit",
+    "deskripsi": "Kue mini manis yang dimasak setengah matang dengan topping cokelat atau keju.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Kue_cubit.jpg",
+    "harga": 9000
+  },
+  {
+    "id": 74,
+    "nama": "Tahu Gejrot",
+    "deskripsi": "Tahu goreng potong kecil disiram kuah asam pedas manis khas Cirebon.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/d/df/Tahu_Gejrot_Cirebon.jpg",
+    "harga": 10000
+  },
+  {
+    "id": 75,
+    "nama": "Opor Ayam",
+    "deskripsi": "Ayam dimasak dalam kuah santan kuning gurih, biasa disajikan saat lebaran.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Opor_Ayam.jpg",
+    "harga": 28000
+  },
+  {
+    "id": 76,
+    "nama": "Nasi Kucing",
+    "deskripsi": "Nasi porsi kecil dengan sambal teri dan tempe khas angkringan Jogja.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Nasi_kucing_angkringan.jpg",
+    "harga": 8000
+  },
+  {
+    "id": 77,
+    "nama": "Tahu Lontong",
+    "deskripsi": "Lontong, tahu goreng, dan bumbu kacang gurih khas Jawa Timur.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Tahu_Lontong_Surabaya.jpg",
+    "harga": 15000
+  },
+  {
+    "id": 78,
+    "nama": "Mie Aceh",
+    "deskripsi": "Mi tebal dimasak dengan bumbu kari pedas khas Aceh, bisa goreng atau kuah.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Mie_Aceh.jpg",
+    "harga": 27000
+  },
+  {
+    "id": 79,
+    "nama": "Ayam Woku",
+    "deskripsi": "Ayam dimasak dengan rempah daun woku khas Manado.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Ayam_Woku_Manado.jpg",
+    "harga": 30000
+  },
+  {
+    "id": 80,
+    "nama": "Pisang Goreng",
+    "deskripsi": "Pisang matang dilapisi adonan tepung lalu digoreng renyah.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/6/68/Pisang_goreng.jpg",
+    "harga": 8000
+  },
+  {
+    "id": 81,
+    "nama": "Wedang Ronde",
+    "deskripsi": "Minuman jahe hangat dengan bola ketan isi kacang dan kolang-kaling.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Wedang_Ronde.jpg",
+    "harga": 12000
+  },
+  {
+    "id": 82,
+    "nama": "Tempe Orek",
+    "deskripsi": "Tempe goreng kecil dimasak dengan bumbu kecap manis dan cabai.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Tempe_orek.jpg",
+    "harga": 9000
+  },
+  {
+    "id": 83,
+    "nama": "Sayur Bayam Bening",
+    "deskripsi": "Sayur bayam sederhana dengan kuah bening dan jagung manis.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Sayur_Bayam.jpg",
+    "harga": 8000
+  },
+  {
+    "id": 84,
+    "nama": "Empal Gentong",
+    "deskripsi": "Daging sapi dimasak dalam kuah santan kuning khas Cirebon.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Empal_Gentong_Cirebon.jpg",
+    "harga": 30000
+  },
+  {
+    "id": 85,
+    "nama": "Sop Iga",
+    "deskripsi": "Sup iga sapi dengan kuah bening gurih dan taburan seledri.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/6/64/Sop_Iga_Sapi.jpg",
+    "harga": 32000
+  },
+  {
+    "id": 86,
+    "nama": "Bika Ambon",
+    "deskripsi": "Kue khas Medan dengan tekstur bersarang dan aroma pandan wangi.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Bika_Ambon_Medan.jpg",
+    "harga": 15000
+  },
+  {
+    "id": 87,
+    "nama": "Kue Lapis Legit",
+    "deskripsi": "Kue berlapis banyak dengan rasa manis dan tekstur lembut.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Lapis_Legit.jpg",
+    "harga": 20000
+  },
+  {
+    "id": 88,
+    "nama": "Gulai Nangka",
+    "deskripsi": "Nangka muda dimasak dalam kuah santan pedas khas Minang.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Gulai_Nangka.jpg",
+    "harga": 18000
+  },
+  {
+    "id": 89,
+    "nama": "Nasi Goreng Kampung",
+    "deskripsi": "Nasi goreng tradisional dengan terasi, cabai, dan telur mata sapi.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Nasi_goreng_kampung.jpg",
+    "harga": 20000
+  },
+  {
+    "id": 90,
+    "nama": "Bubur Ketan Hitam",
+    "deskripsi": "Ketan hitam dimasak lembut disajikan dengan santan manis.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Bubur_ketan_hitam.jpg",
+    "harga": 10000
+  },
+  {
+    "id": 91,
+    "nama": "Sambal Goreng Kentang",
+    "deskripsi": "Kentang goreng kering dimasak dengan sambal dan petai.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Sambal_goreng_kentang.jpg",
+    "harga": 15000
+  },
+  {
+    "id": 92,
+    "nama": "Ayam Rica-Rica",
+    "deskripsi": "Ayam dimasak dengan bumbu cabai merah khas Manado.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Ayam_Rica_Rica.jpg",
+    "harga": 29000
+  },
+  {
+    "id": 93,
+    "nama": "Sate Taichan",
+    "deskripsi": "Sate ayam tanpa bumbu kacang, disajikan dengan sambal pedas dan jeruk nipis.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Sate_Taichan.jpg",
+    "harga": 24000
+  },
+  {
+    "id": 94,
+    "nama": "Nasi Lengko",
+    "deskripsi": "Nasi dengan tahu, tempe, taoge, dan sambal kacang khas Cirebon.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/4/45/Nasi_Lengko_Cirebon.jpg",
+    "harga": 16000
+  },
+  {
+    "id": 95,
+    "nama": "Kue Dadar Gulung",
+    "deskripsi": "Kue dadar hijau isi kelapa parut manis dan gula merah.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/8/83/Dadar_gulung.jpg",
+    "harga": 8000
+  },
+  {
+    "id": 96,
+    "nama": "Bakwan Jagung",
+    "deskripsi": "Gorengan dari jagung manis dan tepung, renyah gurih.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Bakwan_jagung.jpg",
+    "harga": 8000
+  },
+  {
+    "id": 97,
+    "nama": "Perkedel Kentang",
+    "deskripsi": "Kentang tumbuk digoreng dengan bumbu bawang dan merica.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/3/31/Perkedel_Kentang.jpg",
+    "harga": 9000
+  },
+  {
+    "id": 98,
+    "nama": "Es Goyobod",
+    "deskripsi": "Es tradisional dari Bandung berisi agar, tape, dan kelapa muda.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Es_Goyobod_Bandung.jpg",
+    "harga": 12000
+  },
+  {
+    "id": 99,
+    "nama": "Kue Apem",
+    "deskripsi": "Kue tradisional kukus dari tepung beras dengan rasa manis lembut.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Kue_Apem_Jawa.jpg",
+    "harga": 8000
+  },
+  {
+    "id": 100,
+    "nama": "Nasi Goreng Seafood",
+    "deskripsi": "Nasi goreng dengan udang, cumi, dan ikan khas pesisir.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Nasi_goreng_seafood.jpg",
+    "harga": 28000
+  },
+  {
+    "id": 101,
+    "nama": "Pempek Palembang",
+    "deskripsi": "Olahan ikan tenggiri dan sagu khas Palembang disajikan dengan cuko pedas asam manis.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/8/83/Pempek_Palembang.jpg",
+    "harga": 25000
+  },
+  {
+    "id": 102,
+    "nama": "Tekwan",
+    "deskripsi": "Sup ikan khas Palembang dengan jamur kuping dan soun.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/9/90/Tekwan_Palembang.jpg",
+    "harga": 22000
+  },
+  {
+    "id": 103,
+    "nama": "Laksan",
+    "deskripsi": "Irisan pempek lenjer disiram kuah santan kental khas Palembang.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Laksan_Palembang.jpg",
+    "harga": 23000
+  },
+  {
+    "id": 104,
+    "nama": "Pindang Patin",
+    "deskripsi": "Ikan patin dimasak dengan kuah asam pedas segar khas Sumatera Selatan.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/6/66/Pindang_Patin_Palembang.jpg",
+    "harga": 27000
+  },
+  {
+    "id": 105,
+    "nama": "Mie Bangka",
+    "deskripsi": "Mie kuning khas Bangka Belitung dengan topping daging cincang dan kuah kaldu.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Mie_Bangka.jpg",
+    "harga": 23000
+  },
+  {
+    "id": 106,
+    "nama": "Lempah Kuning",
+    "deskripsi": "Masakan ikan dengan bumbu kunyit pedas segar khas Bangka Belitung.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Lempah_Kuning_Bangka.jpg",
+    "harga": 24000
+  },
+  {
+    "id": 107,
+    "nama": "Soto Banjar",
+    "deskripsi": "Soto ayam khas Banjarmasin dengan bumbu rempah dan ketupat.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/1/18/Soto_Banjar.jpg",
+    "harga": 23000
+  },
+  {
+    "id": 108,
+    "nama": "Ketupat Kandangan",
+    "deskripsi": "Ketupat dengan ikan gabus bakar dan kuah santan khas Kalimantan Selatan.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Ketupat_Kandangan.jpg",
+    "harga": 26000
+  },
+  {
+    "id": 109,
+    "nama": "Ayam Cincane",
+    "deskripsi": "Ayam bakar merah manis khas Samarinda dengan bumbu rempah kuat.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/9/93/Ayam_Cincane_Samarinda.jpg",
+    "harga": 29000
+  },
+  {
+    "id": 110,
+    "nama": "Soto Banjar Kuah Susu",
+    "deskripsi": "Variasi Soto Banjar dengan tambahan santan encer, rasa gurih lembut.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Soto_Banjar_Susu.jpg",
+    "harga": 24000
+  },
+  {
+    "id": 111,
+    "nama": "Nasi Balap Puyung",
+    "deskripsi": "Nasi khas Lombok dengan ayam suwir pedas, tempe, dan serundeng.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/8/83/Nasi_Balap_Puyung.jpg",
+    "harga": 23000
+  },
+  {
+    "id": 112,
+    "nama": "Ayam Taliwang",
+    "deskripsi": "Ayam bakar pedas khas Lombok dengan sambal merah menyala.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/0/09/Ayam_Taliwang.jpg",
+    "harga": 30000
+  },
+  {
+    "id": 113,
+    "nama": "Plecing Kangkung",
+    "deskripsi": "Kangkung rebus disiram sambal tomat pedas segar khas Lombok.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Plecing_Kangkung.jpg",
+    "harga": 15000
+  },
+  {
+    "id": 114,
+    "nama": "Sate Lilit Bali",
+    "deskripsi": "Sate ikan cincang berbumbu rempah lilit pada serai khas Bali.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Sate_Lilit_Bali.jpg",
+    "harga": 27000
+  },
+  {
+    "id": 115,
+    "nama": "Lawar Bali",
+    "deskripsi": "Campuran sayuran, kelapa parut, dan daging cincang berbumbu khas Bali.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Lawar_Bali.jpg",
+    "harga": 21000
+  },
+  {
+    "id": 116,
+    "nama": "Bebek Betutu",
+    "deskripsi": "Bebek utuh dibumbui rempah dan dimasak lama hingga empuk.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/7/79/Bebek_Betutu_Bali.jpg",
+    "harga": 38000
+  },
+  {
+    "id": 117,
+    "nama": "Ayam Betutu",
+    "deskripsi": "Ayam berbumbu khas Bali dimasak hingga meresap dan lembut.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Ayam_Betutu.jpg",
+    "harga": 33000
+  },
+  {
+    "id": 118,
+    "nama": "Sate Plecing",
+    "deskripsi": "Sate daging sapi dengan sambal plecing khas Bali.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/8/88/Sate_Plecing_Bali.jpg",
+    "harga": 26000
+  },
+  {
+    "id": 119,
+    "nama": "Jukut Urab",
+    "deskripsi": "Sayuran rebus dengan kelapa parut berbumbu khas Bali.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Jukut_Urab_Bali.jpg",
+    "harga": 15000
+  },
+  {
+    "id": 120,
+    "nama": "Babi Guling",
+    "deskripsi": "Hidangan babi panggang berbumbu lengkap khas Bali.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Babi_Guling_Bali.jpg",
+    "harga": 45000
+  },
+  {
+    "id": 121,
+    "nama": "Sate Sapi Bali",
+    "deskripsi": "Sate sapi dengan bumbu manis gurih khas Bali.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Sate_Sapi_Bali.jpg",
+    "harga": 26000
+  },
+  {
+    "id": 122,
+    "nama": "Rujak Kuah Pindang",
+    "deskripsi": "Rujak buah segar dengan kuah ikan pedas khas Bali.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Rujak_Kuah_Pindang_Bali.jpg",
+    "harga": 12000
+  },
+  {
+    "id": 123,
+    "nama": "Nasi Jinggo",
+    "deskripsi": "Nasi porsi kecil dengan lauk ayam suwir dan sambal khas Bali.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/0/09/Nasi_Jinggo_Bali.jpg",
+    "harga": 8000
+  },
+  {
+    "id": 124,
+    "nama": "Soto Ayam Lamongan",
+    "deskripsi": "Soto ayam dengan koya gurih dan kuah kuning khas Lamongan.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Soto_Ayam_Lamongan.jpg",
+    "harga": 23000
+  },
+  {
+    "id": 125,
+    "nama": "Rawon Surabaya",
+    "deskripsi": "Sup daging dengan kuah hitam dari kluwek khas Jawa Timur.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Rawon_Surabaya.jpg",
+    "harga": 28000
+  },
+  {
+    "id": 126,
+    "nama": "Tahu Tek",
+    "deskripsi": "Tahu goreng dan lontong disiram saus kacang dan petis.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Tahu_Tek_Surabaya.jpg",
+    "harga": 15000
+  },
+  {
+    "id": 127,
+    "nama": "Rujak Cingur",
+    "deskripsi": "Campuran sayur, tahu, tempe, dan mulut sapi dengan sambal petis.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Rujak_Cingur_Surabaya.jpg",
+    "harga": 20000
+  },
+  {
+    "id": 128,
+    "nama": "Lontong Balap",
+    "deskripsi": "Lontong dengan taoge, tahu, dan lentho khas Surabaya.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/8/87/Lontong_Balap_Surabaya.jpg",
+    "harga": 17000
+  },
+  {
+    "id": 129,
+    "nama": "Sego Tempong",
+    "deskripsi": "Nasi pedas dengan lauk ayam, sambal, dan lalapan khas Banyuwangi.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/0/04/Nasi_Tempong_Banyuwangi.jpg",
+    "harga": 23000
+  },
+  {
+    "id": 130,
+    "nama": "Pecel Lele",
+    "deskripsi": "Lele goreng disajikan dengan sambal tomat dan lalapan.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Pecel_Lele.jpg",
+    "harga": 20000
+  },
+  {
+    "id": 131,
+    "nama": "Nasi Uduk Betawi",
+    "deskripsi": "Nasi gurih dari santan disajikan dengan ayam goreng dan sambal kacang.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/9/93/Nasi_Uduk_Betawi.jpg",
+    "harga": 22000
+  },
+  {
+    "id": 132,
+    "nama": "Kerak Telor",
+    "deskripsi": "Telur bebek, ketan, dan serundeng dibakar khas Betawi.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Kerak_Telor.jpg",
+    "harga": 15000
+  },
+  {
+    "id": 133,
+    "nama": "Gado-Gado Betawi",
+    "deskripsi": "Sayur rebus dengan saus kacang dan kerupuk khas Jakarta.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Gado_gado_betawi.jpg",
+    "harga": 20000
+  },
+  {
+    "id": 134,
+    "nama": "Soto Betawi",
+    "deskripsi": "Soto daging dengan kuah santan gurih khas Jakarta.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/2/23/Soto_Betawi.jpg",
+    "harga": 28000
+  },
+  {
+    "id": 135,
+    "nama": "Nasi Ulam",
+    "deskripsi": "Nasi dengan serundeng, kacang tanah, dan ikan asin khas Betawi.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Nasi_Ulam_Betawi.jpg",
+    "harga": 18000
+  },
+  {
+    "id": 136,
+    "nama": "Soto Tangkar",
+    "deskripsi": "Soto iga sapi dengan kuah santan dan rempah khas Betawi.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Soto_Tangkar_Betawi.jpg",
+    "harga": 29000
+  },
+  {
+    "id": 137,
+    "nama": "Ketoprak",
+    "deskripsi": "Tahu, bihun, lontong, dan bumbu kacang gurih.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Ketoprak_Jakarta.jpg",
+    "harga": 17000
+  },
+  {
+    "id": 138,
+    "nama": "Bubur Ayam Jakarta",
+    "deskripsi": "Bubur ayam dengan cakwe, kedelai, dan kecap asin.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Bubur_Ayam_Jakarta.jpg",
+    "harga": 16000
+  },
+  {
+    "id": 139,
+    "nama": "Lontong Sayur Betawi",
+    "deskripsi": "Lontong dengan sayur labu siam dan sambal goreng tahu.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Lontong_Sayur_Betawi.jpg",
+    "harga": 20000
+  },
+  {
+    "id": 140,
+    "nama": "Kue Pancong",
+    "deskripsi": "Kue kelapa setengah matang khas Betawi dengan rasa gurih manis.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Kue_Pancong_Betawi.jpg",
+    "harga": 9000
+  },
+  {
+    "id": 141,
+    "nama": "Soto Padang",
+    "deskripsi": "Soto daging sapi kering renyah khas Padang.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Soto_Padang.jpg",
+    "harga": 26000
+  },
+  {
+    "id": 142,
+    "nama": "Rendang Padang",
+    "deskripsi": "Daging sapi dimasak lama hingga kering berbumbu pekat khas Minang.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Rendang_Padang.jpg",
+    "harga": 35000
+  },
+  {
+    "id": 143,
+    "nama": "Dendeng Balado",
+    "deskripsi": "Irisan daging tipis kering dengan sambal balado pedas.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Dendeng_Balado.jpg",
+    "harga": 30000
+  },
+  {
+    "id": 144,
+    "nama": "Ayam Pop",
+    "deskripsi": "Ayam goreng putih khas Padang dengan sambal merah.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Ayam_Pop_Padang.jpg",
+    "harga": 27000
+  },
+  {
+    "id": 145,
+    "nama": "Gulai Tunjang",
+    "deskripsi": "Gulai kikil sapi dengan kuah santan kental khas Minang.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Gulai_Tunjang_Padang.jpg",
+    "harga": 30000
+  },
+  {
+    "id": 146,
+    "nama": "Soto Padang Bening",
+    "deskripsi": "Soto Padang versi kuah bening segar dengan perkedel kecil.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Soto_Padang_Bening.jpg",
+    "harga": 24000
+  },
+  {
+    "id": 147,
+    "nama": "Gulai Itiak Lado Mudo",
+    "deskripsi": "Bebek dimasak dengan cabai hijau khas Bukittinggi.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Gulai_Itiak_Lado_Mudo.jpg",
+    "harga": 34000
+  },
+  {
+    "id": 148,
+    "nama": "Sate Padang",
+    "deskripsi": "Sate daging sapi dengan kuah kental kuning khas Minang.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Sate_Padang.jpg",
+    "harga": 26000
+  },
+  {
+    "id": 149,
+    "nama": "Lamang Tapai",
+    "deskripsi": "Ketan bakar disajikan dengan tapai hitam manis khas Sumatera Barat.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/1/12/Lamang_Tapai_Padang.jpg",
+    "harga": 15000
+  },
+  {
+    "id": 150,
+    "nama": "Es Tebak Padang",
+    "deskripsi": "Minuman es campur berisi tebak, cincau, dan sirup manis khas Minang.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Es_Tebak_Padang.jpg",
+    "harga": 12000
+  },
+   {
+    "id": 151,
+    "nama": "Rawon Setan",
+    "deskripsi": "Sup daging sapi khas Surabaya dengan kuah hitam dari kluwek yang gurih dan aromatik.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/9/97/Rawon_Setan.jpg",
+    "harga": 32000
+  },
+  {
+    "id": 152,
+    "nama": "Nasi Ulam Betawi",
+    "deskripsi": "Nasi ulam dengan taburan serundeng, timun, dan sambal khas Betawi.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Nasi_Ulam_Betawi.jpg",
+    "harga": 22000
+  },
+  {
+    "id": 153,
+    "nama": "Ayam Rica-Rica",
+    "deskripsi": "Ayam pedas khas Manado dengan cabai melimpah dan aroma daun jeruk.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Ayam_Rica-Rica.jpg",
+    "harga": 27000
+  },
+  {
+    "id": 154,
+    "nama": "Sate Lilit Bali",
+    "deskripsi": "Sate ikan cincang dibumbui rempah Bali dan dipanggang di atas arang.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/1/18/Sate_Lilit_Bali.jpg",
+    "harga": 26000
+  },
+  {
+    "id": 155,
+    "nama": "Sayur Lodeh",
+    "deskripsi": "Sayur santan berisi labu siam, kacang panjang, dan tempe yang gurih lembut.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Sayur_Lodeh.jpg",
+    "harga": 15000
+  },
+  {
+    "id": 156,
+    "nama": "Nasi Goreng Pete",
+    "deskripsi": "Nasi goreng dengan tambahan pete yang harum dan menggugah selera.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Nasi_Goreng_Pete.jpg",
+    "harga": 23000
+  },
+  {
+    "id": 157,
+    "nama": "Sop Iga Sapi",
+    "deskripsi": "Sup iga sapi dengan kuah bening segar dan taburan daun seledri.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Sop_Iga_Sapi.jpg",
+    "harga": 32000
+  },
+  {
+    "id": 158,
+    "nama": "Bakmi Goreng Jawa",
+    "deskripsi": "Mie goreng khas Jawa dengan campuran telur, ayam, dan sayuran.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/6/63/Bakmi_jawa_godog.jpg",
+    "harga": 21000
+  },
+  {
+    "id": 159,
+    "nama": "Gulai Daun Singkong",
+    "deskripsi": "Daun singkong muda dimasak dengan santan dan rempah khas Padang.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Gulai_Daun_Singkong.jpg",
+    "harga": 14000
+  },
+  {
+    "id": 160,
+    "nama": "Tahu Campur Lamongan",
+    "deskripsi": "Tahu goreng, lontong, dan daging sapi dalam kuah petis khas Lamongan.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/7/73/Tahu_Campur_Lamongan.jpg",
+    "harga": 20000
+  },
+  {
+    "id": 161,
+    "nama": "Nasi Tutug Oncom",
+    "deskripsi": "Nasi yang diaduk dengan oncom panggang khas Sunda dan sambal terasi.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/3/36/Nasi_Tutug_Oncom.jpg",
+    "harga": 18000
+  },
+  {
+    "id": 162,
+    "nama": "Opor Ayam",
+    "deskripsi": "Ayam empuk dimasak dengan kuah santan lembut beraroma daun salam.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/9/99/Opor_Ayam.jpg",
+    "harga": 25000
+  },
+  {
+    "id": 163,
+    "nama": "Sayur Bayam",
+    "deskripsi": "Sayur bening bayam dengan jagung manis dan tempe, cocok untuk sarapan.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Sayur_Bayam.jpg",
+    "harga": 12000
+  },
+  {
+    "id": 164,
+    "nama": "Perkedel Kentang",
+    "deskripsi": "Kentang goreng lembut yang dibumbui dengan lada dan bawang goreng.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Perkedel_Kentang.jpg",
+    "harga": 10000
+  },
+  {
+    "id": 165,
+    "nama": "Ayam Woku Belanga",
+    "deskripsi": "Masakan khas Manado dengan ayam dimasak rempah dan daun kemangi segar.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Ayam_Woku.jpg",
+    "harga": 29000
+  },
+  {
+    "id": 166,
+    "nama": "Lontong Kari Medan",
+    "deskripsi": "Lontong dengan kuah kari kental berisi daging dan telur rebus.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Lontong_Kari_Medan.jpg",
+    "harga": 23000
+  },
+  {
+    "id": 167,
+    "nama": "Tahu Isi",
+    "deskripsi": "Tahu goreng berisi sayuran dengan kulit renyah dan sambal kecap pedas.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Tahu_Isi.jpg",
+    "harga": 8000
+  },
+  {
+    "id": 168,
+    "nama": "Asinan Bogor",
+    "deskripsi": "Campuran buah dan sayur segar dengan bumbu kacang asam pedas khas Bogor.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Asinan_Bogor.jpg",
+    "harga": 15000
+  },
+  {
+    "id": 169,
+    "nama": "Cilok Bandung",
+    "deskripsi": "Bola-bola kenyal dari tepung tapioka disajikan dengan saus kacang pedas manis.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Cilok_Bandung.jpg",
+    "harga": 10000
+  },
+  {
+    "id": 170,
+    "nama": "Pempek Palembang",
+    "deskripsi": "Olahan ikan tenggiri khas Palembang dengan cuko pedas asam manis.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Pempek_Kapal_Selam.jpg",
+    "harga": 18000
+  },
+  {
+    "id": 171,
+    "nama": "Lupis Ketan",
+    "deskripsi": "Kue tradisional dari ketan dengan taburan kelapa dan gula merah cair.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Lupis_Ketan.jpg",
+    "harga": 9000
+  },
+  {
+    "id": 172,
+    "nama": "Es Selendang Mayang",
+    "deskripsi": "Minuman manis khas Betawi dari tepung hunkwe dan santan segar.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Es_Selendang_Mayang.jpg",
+    "harga": 12000
+  },
+  {
+    "id": 173,
+    "nama": "Wedang Uwuh",
+    "deskripsi": "Minuman herbal tradisional dari rempah-rempah seperti jahe, kayu manis, dan cengkih.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Wedang_Uwuh.jpg",
+    "harga": 10000
+  },
+  {
+    "id": 174,
+    "nama": "Sate Klathak",
+    "deskripsi": "Sate kambing khas Yogyakarta dibakar dengan tusuk besi dan bumbu sederhana.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/1/12/Sate_Klathak.jpg",
+    "harga": 30000
+  },
+  {
+    "id": 175,
+    "nama": "Gado-Gado Betawi",
+    "deskripsi": "Sayur rebus dan lontong dengan saus kacang kental khas Betawi.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Gado_gado_Jakarta.JPG",
+    "harga": 18000
+  },
+  {
+    "id": 176,
+    "nama": "Rujak Buah Pedas",
+    "deskripsi": "Irisan buah segar dengan bumbu kacang pedas manis khas Indonesia.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Rujak_Buah.jpg",
+    "harga": 13000
+  },
+  {
+    "id": 177,
+    "nama": "Bubur Kacang Hijau",
+    "deskripsi": "Bubur kacang hijau lembut dengan santan dan gula merah cair.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Bubur_Kacang_Hijau.jpg",
+    "harga": 10000
+  },
+  {
+    "id": 178,
+    "nama": "Sate Taichan",
+    "deskripsi": "Sate ayam tanpa bumbu kacang, hanya sambal dan jeruk limau segar.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/4/49/Sate_Taichan.jpg",
+    "harga": 22000
+  },
+  {
+    "id": 179,
+    "nama": "Tahu Gejrot",
+    "deskripsi": "Tahu goreng potong kecil disiram kuah gula merah pedas khas Cirebon.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Tahu_Gejrot.jpg",
+    "harga": 9000
+  },
+  {
+    "id": 180,
+    "nama": "Seblak Bandung",
+    "deskripsi": "Kerupuk basah pedas khas Bandung dengan telur dan topping bakso.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Seblak_Bandung.jpg",
+    "harga": 15000
+  },
+  {
+    "id": 181,
+    "nama": "Pecel Madiun",
+    "deskripsi": "Sayur rebus dengan sambal kacang pedas khas Madiun, disajikan dengan rempeyek.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/3/30/Pecel_Madiun.jpg",
+    "harga": 17000
+  },
+  {
+    "id": 182,
+    "nama": "Sate Kerang Surabaya",
+    "deskripsi": "Kerang dimasak dengan bumbu pedas manis lalu ditusuk seperti sate.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Sate_Kerang_Surabaya.jpg",
+    "harga": 16000
+  },
+  {
+    "id": 183,
+    "nama": "Gudeg Manggar",
+    "deskripsi": "Gudeg khas Bantul dari bunga kelapa muda yang gurih manis.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Gudeg_Manggar.jpg",
+    "harga": 27000
+  },
+  {
+    "id": 184,
+    "nama": "Empal Gentong",
+    "deskripsi": "Masakan daging sapi khas Cirebon dengan kuah santan gurih berbumbu rempah.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Empal_Gentong.jpg",
+    "harga": 30000
+  },
+  {
+    "id": 185,
+    "nama": "Sop Kambing Betawi",
+    "deskripsi": "Sop kambing dengan kuah santan gurih dan aroma rempah khas Betawi.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Sop_Kambing_Betawi.jpg",
+    "harga": 33000
+  },
+  {
+    "id": 186,
+    "nama": "Bebek Betutu",
+    "deskripsi": "Bebek utuh dimasak perlahan dengan rempah Bali pedas hingga empuk.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Bebek_Betutu_Bali.jpg",
+    "harga": 35000
+  },
+  {
+    "id": 187,
+    "nama": "Ayam Taliwang",
+    "deskripsi": "Ayam bakar pedas khas Lombok dengan bumbu cabai merah kering.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/3/33/Ayam_Taliwang.jpg",
+    "harga": 32000
+  },
+  {
+    "id": 188,
+    "nama": "Plecing Kangkung",
+    "deskripsi": "Kangkung rebus dengan sambal tomat pedas segar khas Lombok.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Plecing_Kangkung.jpg",
+    "harga": 15000
+  },
+  {
+    "id": 189,
+    "nama": "Sate Bulayak",
+    "deskripsi": "Sate khas Lombok disajikan dengan lontong daun aren unik berbentuk spiral.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Sate_Bulayak_Lombok.jpg",
+    "harga": 25000
+  },
+  {
+    "id": 190,
+    "nama": "Babi Guling Bali",
+    "deskripsi": "Daging babi panggang garing khas Bali dengan bumbu genep pedas gurih.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Babi_Guling_Bali.jpg",
+    "harga": 40000
+  },
+  {
+    "id": 191,
+    "nama": "Lontong Kupang",
+    "deskripsi": "Kupang laut kecil disajikan dengan lontong, petis, dan sambal khas Surabaya.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Lontong_Kupang.jpg",
+    "harga": 16000
+  },
+  {
+    "id": 192,
+    "nama": "Rawon Branggahan",
+    "deskripsi": "Rawon khas Jawa Timur dengan potongan daging besar dan sambal terasi.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/9/97/Rawon_Setan.jpg",
+    "harga": 31000
+  },
+  {
+    "id": 193,
+    "nama": "Bebek Madura",
+    "deskripsi": "Bebek goreng garing dengan sambal hitam khas Madura.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Bebek_Madura.jpg",
+    "harga": 32000
+  },
+  {
+    "id": 194,
+    "nama": "Rujak Soto Banyuwangi",
+    "deskripsi": "Campuran rujak dan soto khas Banyuwangi, unik perpaduan pedas manis gurih.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Rujak_Soto_Banyuwangi.jpg",
+    "harga": 21000
+  },
+  {
+    "id": 195,
+    "nama": "Sego Tempong",
+    "deskripsi": "Nasi dengan lauk sederhana dan sambal super pedas khas Banyuwangi.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/5/59/Sego_Tempong.jpg",
+    "harga": 18000
+  },
+  {
+    "id": 196,
+    "nama": "Sate Plecing",
+    "deskripsi": "Sate ayam Lombok disiram sambal plecing segar berbumbu cabai rawit.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Sate_Plecing.jpg",
+    "harga": 24000
+  },
+  {
+    "id": 197,
+    "nama": "Ayam Goreng Kalasan",
+    "deskripsi": "Ayam goreng manis gurih dengan kremesan khas Yogyakarta.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Ayam_Goreng_Kalasan.jpg",
+    "harga": 23000
+  },
+  {
+    "id": 198,
+    "nama": "Mangut Lele",
+    "deskripsi": "Lele asap dimasak kuah santan pedas khas Jawa Tengah.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Mangut_Lele.jpg",
+    "harga": 22000
+  },
+  {
+    "id": 199,
+    "nama": "Nasi Liwet Solo",
+    "deskripsi": "Nasi gurih khas Solo dengan ayam suwir, telur pindang, dan sambal goreng.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Nasi_Liwet_Solo.jpg",
+    "harga": 25000
+  },
+  {
+    "id": 200,
+    "nama": "Sate Klatak Pak Pong",
+    "deskripsi": "Sate kambing khas Imogiri dibakar dengan tusuk besi dan garam saja.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/1/12/Sate_Klathak.jpg",
+    "harga": 30000
+  },
+  {
+    "id": 201,
+    "nama": "Gudeg Yogya Komplit",
+    "deskripsi": "Nangka muda dimasak manis disajikan dengan ayam, krecek, dan telur.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/5/51/Gudeg_yogyakarta.jpg",
+    "harga": 28000
+  },
+  {
+    "id": 202,
+    "nama": "Tongseng Kambing",
+    "deskripsi": "Masakan daging kambing dengan kuah santan pedas manis khas Jawa.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Tongseng_Kambing.jpg",
+    "harga": 31000
+  },
+  {
+    "id": 203,
+    "nama": "Bakso Urat Malang",
+    "deskripsi": "Bakso besar urat kenyal disajikan dengan mie dan kuah gurih.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/4/45/Bakso_malang.jpg",
+    "harga": 20000
+  },
+  {
+    "id": 204,
+    "nama": "Mie Aceh",
+    "deskripsi": "Mi tebal dengan bumbu kari khas Aceh, bisa goreng atau rebus.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Mie_Aceh.jpg",
+    "harga": 27000
+  },
+  {
+    "id": 205,
+    "nama": "Nasi Goreng Aceh",
+    "deskripsi": "Nasi goreng berbumbu kari khas Aceh dengan irisan daging sapi.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Nasi_Goreng_Aceh.jpg",
+    "harga": 26000
+  },
+  {
+    "id": 206,
+    "nama": "Kari Kambing Medan",
+    "deskripsi": "Kari kental beraroma rempah dengan potongan kambing empuk.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/5/52/Kari_Kambing_Medan.jpg",
+    "harga": 32000
+  },
+  {
+    "id": 207,
+    "nama": "Soto Medan",
+    "deskripsi": "Soto santan khas Medan dengan ayam suwir dan kentang goreng.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/5/55/Soto_Medan.jpg",
+    "harga": 25000
+  },
+  {
+    "id": 208,
+    "nama": "Nasi Kapau Bukittinggi",
+    "deskripsi": "Nasi dengan lauk khas Minang seperti rendang, ayam pop, dan sambal lado.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Nasi_Padang.JPG",
+    "harga": 30000
+  },
+  {
+    "id": 209,
+    "nama": "Sate Padang Pariaman",
+    "deskripsi": "Sate khas Pariaman dengan saus kental berbumbu rempah.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Sate_Padang_Pariaman.jpg",
+    "harga": 27000
+  },
+  {
+    "id": 210,
+    "nama": "Ikan Bakar Jimbaran",
+    "deskripsi": "Ikan laut bakar dengan bumbu kecap pedas dan sambal matah.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/8/84/Ikan_Bakar_Jimbaran.jpg",
+    "harga": 34000
+  },
+  {
+    "id": 211,
+    "nama": "Udang Bakar Madu",
+    "deskripsi": "Udang panggang dengan saus madu pedas manis.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/1/17/Udang_Bakar_Madu.jpg",
+    "harga": 32000
+  },
+  {
+    "id": 212,
+    "nama": "Kepiting Saus Padang",
+    "deskripsi": "Kepiting segar dimasak dengan saus cabai merah pedas gurih khas Padang.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Kepiting_Saus_Padang.jpg",
+    "harga": 38000
+  },
+  {
+    "id": 213,
+    "nama": "Kerang Hijau Saus Tiram",
+    "deskripsi": "Kerang hijau tumis saus tiram dengan bawang putih dan cabai.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Kerang_Hijau_Saus_Tiram.jpg",
+    "harga": 28000
+  },
+  {
+    "id": 214,
+    "nama": "Ikan Asam Pedas",
+    "deskripsi": "Ikan dimasak dengan kuah asam pedas segar khas Sumatra.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Ikan_Asam_Pedas.jpg",
+    "harga": 29000
+  },
+  {
+    "id": 215,
+    "nama": "Sayur Bobor",
+    "deskripsi": "Sayur bayam dan labu siam dalam kuah santan ringan gurih.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Sayur_Bobor.jpg",
+    "harga": 13000
+  },
+  {
+    "id": 216,
+    "nama": "Kolak Ubi",
+    "deskripsi": "Ubi dan pisang direbus dengan kuah santan manis gula merah.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Kolak_Pisang.jpg",
+    "harga": 11000
+  },
+  {
+    "id": 217,
+    "nama": "Pisang Goreng Keju",
+    "deskripsi": "Pisang goreng garing disajikan dengan keju parut dan susu kental.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Pisang_Goreng_Keju.jpg",
+    "harga": 10000
+  },
+  {
+    "id": 218,
+    "nama": "Singkong Thailand",
+    "deskripsi": "Singkong kukus lembut dengan saus santan kental manis.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Singkong_Thailand.jpg",
+    "harga": 12000
+  },
+  {
+    "id": 219,
+    "nama": "Cendol Durian",
+    "deskripsi": "Cendol hijau lembut dengan daging durian dan gula aren cair.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Cendol_Bandung.jpg",
+    "harga": 16000
+  },
+  {
+    "id": 220,
+    "nama": "Es Doger",
+    "deskripsi": "Es serut dengan tape, ketan, dan kelapa muda khas Bandung.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Es_Doger_Bandung.jpg",
+    "harga": 15000
+  },
+  {
+    "id": 221,
+    "nama": "Es Pisang Ijo",
+    "deskripsi": "Pisang dibungkus adonan hijau disajikan dengan es dan sirup manis khas Makassar.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Es_Pisang_Ijo.jpg",
+    "harga": 15000
+  },
+  {
+    "id": 222,
+    "nama": "Es Kopyor",
+    "deskripsi": "Minuman segar dari kelapa kopyor, sirup merah, dan es serut.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Es_Kopyor.jpg",
+    "harga": 14000
+  },
+  {
+    "id": 223,
+    "nama": "Wedang Ronde",
+    "deskripsi": "Minuman jahe hangat dengan bola ketan isi kacang manis.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Wedang_Ronde.jpg",
+    "harga": 12000
+  },
+  {
+    "id": 224,
+    "nama": "Bandrek",
+    "deskripsi": "Minuman tradisional hangat dari jahe, gula merah, dan susu.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/d/db/Wedang_Jahe.jpg",
+    "harga": 10000
+  },
+  {
+    "id": 225,
+    "nama": "Bajigur",
+    "deskripsi": "Minuman hangat dari santan, jahe, dan gula aren khas Sunda.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Bajigur.jpg",
+    "harga": 10000
+  },
+  {
+    "id": 226,
+    "nama": "Susu Jahe Madu",
+    "deskripsi": "Susu hangat dengan campuran jahe dan madu alami.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/7/72/Susu_Jahe.jpg",
+    "harga": 11000
+  },
+  {
+    "id": 227,
+    "nama": "Teh Tarik Aceh",
+    "deskripsi": "Teh hitam kental dicampur susu lalu ditarik hingga berbusa.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Teh_Tarik.jpg",
+    "harga": 9000
+  },
+  {
+    "id": 228,
+    "nama": "Kopi Tubruk",
+    "deskripsi": "Kopi hitam khas Indonesia diseduh langsung dengan air panas.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Kopi_Tubruk.jpg",
+    "harga": 8000
+  },
+  {
+    "id": 229,
+    "nama": "Kopi Luwak",
+    "deskripsi": "Kopi premium dari biji yang difermentasi alami oleh luwak.",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/1/19/Kopi_Luwak.jpg",
+    "harga": 45000
+  }
+]
